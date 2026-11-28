@@ -12,7 +12,7 @@ import streamlit.components.v1 as components
 # ============================================================
 # 1. CẤU HÌNH QUÁN  (sửa tại đây)
 # ============================================================
-SHOP_NAME = "Tiệm trà sữa phê"
+SHOP_NAME = "Hin"
 SHOP_ADDRESS = "110/55/22 đường số 30, phường An Nhơn, TP HCM"
 SHOP_PHONE = "0773154830"
 
