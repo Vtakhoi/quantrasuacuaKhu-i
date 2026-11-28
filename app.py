@@ -12,9 +12,9 @@ import streamlit.components.v1 as components
 # ============================================================
 # 1. CẤU HÌNH QUÁN  (sửa tại đây)
 # ============================================================
-SHOP_NAME = "TRÀ SỮA VUI VẺ"
-SHOP_ADDRESS = "123 Nguyễn Huệ, Quận 1, TP.HCM"
-SHOP_PHONE = "0900 000 000"
+SHOP_NAME = "Tiệm trà sữa phê"
+SHOP_ADDRESS = "110/55/22 đường số 30, phường An Nhơn, TP HCM"
+SHOP_PHONE = "0773154830"
 
 # ------------------------------------------------------------
 # MENU: giá size M. Dán link ảnh vào "image":
@@ -24,11 +24,11 @@ SHOP_PHONE = "0900 000 000"
 PLACEHOLDER = "https://placehold.co/400x400/png?text="
 MENU = {
     "Trà sữa trân châu": {"price": 35000, "image": "https://png.pngtree.com/png-vector/20240529/ourmid/pngtree-bubble-boba-milk-tea-pearl-tapioca-ball-asian-favorite-drink-png-image_12523440.png"},
-    "Trà sữa matcha":    {"price": 42000, "image": PLACEHOLDER + "Tra+sua+matcha"},
-    "Trà đào cam sả":    {"price": 38000, "image": PLACEHOLDER + "Tra+dao+cam+sa"},
-    "Trà vải":           {"price": 36000, "image": PLACEHOLDER + "Tra+vai"},
-    "Cà phê sữa":        {"price": 30000, "image": PLACEHOLDER + "Ca+phe+sua"},
-    "Sinh tố xoài":      {"price": 45000, "image": PLACEHOLDER + "Sinh+to+xoai"},
+    "Trà sữa matcha":    {"price": 42000, "image": "https://cdn.hachihachi.com.vn/Uploads/_6/CMS/Blog/AmThuc/2025/T2/tra-sua-matcha.jpg"},
+    "Trà đào cam sả":    {"price": 38000, "image": "https://beptruong.edu.vn/wp-content/uploads/2020/10/tra-dao-cam-sa.jpg"},
+    "Trà vải":           {"price": 36000, "image": "https://pullscoffee.com/wp-content/uploads/2024/08/ly-1.png"},
+    "Cà phê sữa":        {"price": 30000, "image": "https://images2.thanhnien.vn/528068263637045248/2026/3/20/4-sua-dac-17740093308831355777371.png"},
+    "Sinh tố xoài":      {"price": 45000, "image": "https://dayphache.edu.vn/wp-content/uploads/2016/02/cach-lam-sinh-to-xoai-sua-dac.jpg"},
 }
 
 SIZES = {"M": 0, "L": 7000}  # phụ thu theo size
