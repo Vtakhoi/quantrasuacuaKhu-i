@@ -23,7 +23,7 @@ SHOP_PHONE = "0900 000 000"
 # ------------------------------------------------------------
 PLACEHOLDER = "https://placehold.co/400x400/png?text="
 MENU = {
-    "Trà sữa trân châu": {"price": 35000, "image": https://png.pngtree.com/png-vector/20240529/ourmid/pngtree-bubble-boba-milk-tea-pearl-tapioca-ball-asian-favorite-drink-png-image_12523440.png"},
+    "Trà sữa trân châu": {"price": 35000, "image": "https://png.pngtree.com/png-vector/20240529/ourmid/pngtree-bubble-boba-milk-tea-pearl-tapioca-ball-asian-favorite-drink-png-image_12523440.png"},
     "Trà sữa matcha":    {"price": 42000, "image": PLACEHOLDER + "Tra+sua+matcha"},
     "Trà đào cam sả":    {"price": 38000, "image": PLACEHOLDER + "Tra+dao+cam+sa"},
     "Trà vải":           {"price": 36000, "image": PLACEHOLDER + "Tra+vai"},
