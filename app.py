@@ -28,7 +28,7 @@ H4 = "https://laodong.vn/dinh-duong-am-thuc/bat-ngo-voi-nhung-loi-ich-cua-tra-va
 H5 = "https://oola.vn/product/ca-phe-sua/"
 H6 = "https://dayphache.edu.vn/cach-lam-sinh-to-xoai"
 MENU = {
-    "Trà sữa trân châu": {"price": 35000, "image": H1 + "Tra+sua+tran+chau"},
+    "Trà sữa trân châu": {"price": 35000, "image": https://png.pngtree.com/png-vector/20240529/ourmid/pngtree-bubble-boba-milk-tea-pearl-tapioca-ball-asian-favorite-drink-png-image_12523440.png + "Tra+sua+tran+chau"},
     "Trà sữa matcha":    {"price": 42000, "image": H2 + "Tra+sua+matcha"},
     "Trà đào cam sả":    {"price": 38000, "image": H3 + "Tra+dao+cam+sa"},
     "Trà vải":           {"price": 36000, "image": H4 + "Tra+vai"},
