@@ -29,6 +29,7 @@ MENU = {
     "Trà vải":           {"price": 36000, "image": "https://pullscoffee.com/wp-content/uploads/2024/08/ly-1.png"},
     "Cà phê sữa":        {"price": 30000, "image": "https://images2.thanhnien.vn/528068263637045248/2026/3/20/4-sua-dac-17740093308831355777371.png"},
     "Sinh tố xoài":      {"price": 45000, "image": "https://dayphache.edu.vn/wp-content/uploads/2016/02/cach-lam-sinh-to-xoai-sua-dac.jpg"},
+    "Bánh tráng trộn":   {"price": 15000, "image": "https://banhtrangdom.com/wp-content/uploads/2023/06/tron-top-mo.png"},
 }
 
 SIZES = {"M": 0, "L": 7000}  # phụ thu theo size
