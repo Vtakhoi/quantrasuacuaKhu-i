@@ -13,22 +13,27 @@ import streamlit.components.v1 as components
 # 1. CẤU HÌNH QUÁN  (sửa tại đây)
 # ============================================================
 SHOP_NAME = "TRÀ SỮA VUI VẺ"
-SHOP_ADDRESS = "123 Nguyễn Huệ, Quận 1, TP.HCM"
-SHOP_PHONE = "0900 000 000"
+SHOP_ADDRESS = "110/55/22 đường số 30, phường An Nhơn, TP HCM"
+SHOP_PHONE = "0357895787"
 
 # ------------------------------------------------------------
 # MENU: giá size M. Dán link ảnh vào "image":
 #   Google Hình ảnh -> chuột phải vào ảnh -> "Sao chép địa chỉ hình ảnh"
 #   (link nên có đuôi .jpg / .png / .webp)
 # ------------------------------------------------------------
-PLACEHOLDER = "https://placehold.co/400x400/png?text="
+H1 = "https://store.longphuong.vn/cach-lam-tra-sua-tran-chau-duong-den-don-gian-ma-ngon-tai-nha/"
+H2 = "https://beptruong.edu.vn/cach-pha-tra-sua-matcha"
+H3 = "https://www.dienmayxanh.com/vao-bep/cach-lam-tra-dao-cam-sa-da-khat-ngay-he-00787?srsltid=AY6E962wvww7V_FxVF3m2jrIcdag-KwT0HW1wT95kOIR9BDucgpU1GJb"
+H4 = "https://laodong.vn/dinh-duong-am-thuc/bat-ngo-voi-nhung-loi-ich-cua-tra-vai-doi-voi-suc-khoe-1067406.ldo"
+H5 = "https://oola.vn/product/ca-phe-sua/"
+H6 = "https://dayphache.edu.vn/cach-lam-sinh-to-xoai"
 MENU = {
-    "Trà sữa trân châu": {"price": 35000, "image": PLACEHOLDER + "Tra+sua+tran+chau"},
-    "Trà sữa matcha":    {"price": 42000, "image": PLACEHOLDER + "Tra+sua+matcha"},
-    "Trà đào cam sả":    {"price": 38000, "image": PLACEHOLDER + "Tra+dao+cam+sa"},
-    "Trà vải":           {"price": 36000, "image": PLACEHOLDER + "Tra+vai"},
-    "Cà phê sữa":        {"price": 30000, "image": PLACEHOLDER + "Ca+phe+sua"},
-    "Sinh tố xoài":      {"price": 45000, "image": PLACEHOLDER + "Sinh+to+xoai"},
+    "Trà sữa trân châu": {"price": 35000, "image": H1 + "Tra+sua+tran+chau"},
+    "Trà sữa matcha":    {"price": 42000, "image": H2 + "Tra+sua+matcha"},
+    "Trà đào cam sả":    {"price": 38000, "image": H3 + "Tra+dao+cam+sa"},
+    "Trà vải":           {"price": 36000, "image": H4 + "Tra+vai"},
+    "Cà phê sữa":        {"price": 30000, "image": H5 + "Ca+phe+sua"},
+    "Sinh tố xoài":      {"price": 45000, "image": H6 + "Sinh+to+xoai"},
 }
 
 SIZES = {"M": 0, "L": 7000}  # phụ thu theo size
