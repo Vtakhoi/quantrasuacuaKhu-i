@@ -21,7 +21,7 @@ SHOP_PHONE = "0357895787"
 #   Google Hình ảnh -> chuột phải vào ảnh -> "Sao chép địa chỉ hình ảnh"
 #   (link nên có đuôi .jpg / .png / .webp)
 # ------------------------------------------------------------
-H1 = "https://store.longphuong.vn/cach-lam-tra-sua-tran-chau-duong-den-don-gian-ma-ngon-tai-nha/"
+H1 = "https://vi.pngtree.com/freepng/boba-tea-milk-drink-with-tapioca-pearls-and-ice-cubes-in-a-tall-glass-cup_24143406.html"
 H2 = "https://beptruong.edu.vn/cach-pha-tra-sua-matcha"
 H3 = "https://www.dienmayxanh.com/vao-bep/cach-lam-tra-dao-cam-sa-da-khat-ngay-he-00787?srsltid=AY6E962wvww7V_FxVF3m2jrIcdag-KwT0HW1wT95kOIR9BDucgpU1GJb"
 H4 = "https://laodong.vn/dinh-duong-am-thuc/bat-ngo-voi-nhung-loi-ich-cua-tra-vai-doi-voi-suc-khoe-1067406.ldo"
