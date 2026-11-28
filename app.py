@@ -90,7 +90,7 @@ def build_text_bill(bill_no, customer, cart, totals, discount_pct, vat_pct, paid
         "-" * w,
         f"Tạm tính: {money(subtotal)}".rjust(w),
         f"Giảm giá ({discount_pct:g}%): -{money(discount)}".rjust(w),
-        f"VAT ({vat_pct:g}%): {money(vat)}".rjust(w),
+        f"VAT ({vat_pct:10}%): {money(vat)}".rjust(w),
         f"TỔNG CỘNG: {money(total)}".rjust(w),
     ]
     if paid:
